@@ -1,0 +1,51 @@
+{
+  "sources": [
+    {
+      "id": "crim_parcelas_2018",
+      "name": "CRIM Parcelario 2018",
+      "kind": "arcgis_parcels",
+      "url": "https://sigejp.pr.gov/server/rest/services/crim/crim_parcelas/MapServer/0/query",
+      "enabled": true,
+      "access_mode": "official_api",
+      "terms_status": "public_endpoint_reviewed",
+      "license": "Government public endpoint; preserve provenance and verify reuse terms before redistribution",
+      "attribution": "Centro de Recaudación de Ingresos Municipales / Junta de Planificación de Puerto Rico",
+      "rate_limit_seconds": 1.0,
+      "notes": "The ArcGIS service describes this layer as Parcelarios CRIM 2018."
+    },
+    {
+      "id": "census_acs5_2024_pr",
+      "name": "US Census ACS 2024 Puerto Rico municipality profiles",
+      "kind": "census_municipality",
+      "url": "https://api.census.gov/data/2024/acs/acs5",
+      "enabled": true,
+      "access_mode": "open_license",
+      "terms_status": "public_domain",
+      "license": "CC0 / United States Government public data",
+      "attribution": "U.S. Census Bureau",
+      "rate_limit_seconds": 0.5
+    },
+    {
+      "id": "openstreetmap_pr_context",
+      "name": "OpenStreetMap Puerto Rico context",
+      "kind": "overpass_context",
+      "url": "https://overpass-api.de/api/interpreter",
+      "enabled": false,
+      "access_mode": "open_license",
+      "terms_status": "odbl",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "rate_limit_seconds": 5.0,
+      "notes": "Disabled by default to avoid loading the shared Overpass service accidentally."
+    }
+  ],
+  "scraping_policy": {
+    "require_robots_permission": true,
+    "require_terms_approval": true,
+    "allow_authenticated_pages": false,
+    "allow_captcha_bypass": false,
+    "collect_personal_contact_data": false,
+    "download_listing_photos": false
+  }
+}
+
